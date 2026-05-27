@@ -1,0 +1,6 @@
+temp-sms-app/
+├── server.js          (The Backend Node.js server)
+├── package.json       (Project configuration dependencies)
+└── public/            (The Folder for frontend assets)
+    ├── index.html     (The User Interface)
+    └── style.css      (The Stylesheet)
